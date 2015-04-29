@@ -2,6 +2,7 @@
 ** Already done:**
 + Parsing tables from PMC files
 + Structural table analysis (obtaining for each data cell, its headers, stubs and other connected data)
+
 **To be done:**
 + Syntactical analysis (obtain what are the types of values in cells and link it to parts in headers and stubs)
 + Pragmatic analysis (classify tables by the reason why it was used)
