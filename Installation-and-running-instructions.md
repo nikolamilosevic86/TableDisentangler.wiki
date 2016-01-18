@@ -19,3 +19,9 @@ Command to run on PMC data set:
 java -jar TableAnnotator.jar PMCDataPath PMC
 makestats -compexclassify -doie -ld -databasesave
 ```
+
+## Referencing
+
+If you use TableAnnotator you can reference following papers:
+Extracting patient data from tables in clinical literature: Case study on extraction of BMI, weight and number of patients; Nikola Milosevic, Cassie Gregson, Rober Hernandez, Goran Nenadic; 9th International Conference on Health Informatics - HealthInf 2016
+https://www.academia.edu/19974490/Extracting_patient_data_from_tables_in_clinical_literature_Case_study_on_extraction_of_BMI_weight_and_number_of_patients
