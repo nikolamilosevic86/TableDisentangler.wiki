@@ -1,0 +1,1 @@
+![Image of database model](https://github.com/nikolamilosevic86/TableAnnotator/blob/master/DatabaseModel.png)
