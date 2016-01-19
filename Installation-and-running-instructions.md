@@ -2,12 +2,14 @@
 For annotation it is necessary to install [MetaMap](https://metamap.nlm.nih.gov/) and [WordNet](https://wordnet.princeton.edu/). 
 
 ## Installation
-1. Download zip file from https://github.com/nikolamilosevic86/TableAnnotator/releases/tag/0.2
+1. Download zip file from https://github.com/nikolamilosevic86/TableAnnotator/releases/tag/0.2.1
 2. Unzip folder
 3. Check settings.cfg file and edit what is necessary
 4. Check file_properties.xml (possibly no edit is necessary if WordNet is installed correctly and you run on Windows)
 
 ## Running
+First start MetaMap and DBPedia if you require tagging by them (changeable in settings.cfg file)
+
 Command to run on dailymed data set: 
 ```
 java -jar TableAnnotator.jar DrugLabelSmall\prescription dailymed
