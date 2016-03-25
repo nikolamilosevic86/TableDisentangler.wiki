@@ -1,4 +1,4 @@
-This document explains more database table where the annotations are stored. For more information about database schema, please have a look at [[https://github.com/nikolamilosevic86/TableAnnotator/wiki/Database-schema|this page]] 
+This document explains more database table where the annotations are stored. For more information about database schema, please have a look at [[this page|https://github.com/nikolamilosevic86/TableAnnotator/wiki/Database-schema]] 
 * idAnnotation - Id in table, just for indexing database purposes
 * Content - String content. It contains part of the string that was annotated (not whole string inside the cell).
 * Start - Starting position where the annotation starts.
