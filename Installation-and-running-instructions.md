@@ -22,6 +22,13 @@ java -jar TableAnnotator.jar PMCDataPath PMC
 makestats -compexclassify -doie -ld -databasesave
 ```
 
+For both PMC data and DailyMed we created shell script that processes files. Shell scripts are called:
+- ProcessDailyMed.sh
+- ProcessPMC.sh
+It should be possible to run them on both Windows and Linux operating systems. 
+
+ProcessPMC.sh takes data from PMCSmall folder and processes them. In settings.cfg files should be set up access to the database and other resources and in file_properties.xml file should be set up path to the WordNet. Similar work does ProcessDailyMed.sh, just it takes data from DrugLabelSmall\prescription folder. Example files are included in the release.
+
 ## Referencing
 
 If you use TableAnnotator you can reference following papers:
