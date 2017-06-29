@@ -30,6 +30,14 @@ It should be possible to run them on both Windows and Linux operating systems.
 
 ProcessPMC.sh takes data from PMCSmall folder and processes them. In settings.cfg files should be set up access to the database and other resources and in file_properties.xml file should be set up path to the WordNet. Similar work does ProcessDailyMed.sh, just it takes data from DrugLabelSmall\prescription folder. Example files are included in the release.
 
+### Disentangling PDF documents
+We implemented table disentangling reader that takes HTMLs converted from PDFs using [BCL easyConverter SDK (version 5)](http://www.pdfonline.com/easyconverter/sdk/pdf-to-html/). Our lookup and testing proved it to be the best available PDF to HTML converter. It is unfortunately commercial and quite expensive tool, however, it gave us the best results so we used it. It is possible to make other readers for converted PDF to XML or HTML. 
+
+In order to run it, you can use the following command:
+```
+java -jar TableAnnotator.jar Path/To/easyPDF2HTMLoutput easyPDF2HTML makestats -compexclassify -doie -ld -databasesave
+```
+
 ## Referencing
 
 If you use TableAnnotator you can reference following papers:
